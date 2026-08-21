@@ -101,17 +101,30 @@ section[id] {
   border-radius: 14px;
   background: linear-gradient(135deg, var(--blue-500), var(--navy-700));
   color: var(--white);
-  font-size: 0.88rem;
+  font-size: 1.05rem;
   font-weight: 800;
+  box-shadow: 0 7px 16px rgba(38, 135, 223, 0.28);
 }
 
 .brand-text {
-  font-size: 1rem;
+  display: flex;
+  flex-direction: column;
+  font-size: 0.98rem;
+  line-height: 1.05;
   text-transform: uppercase;
 }
 
 .brand-text strong {
-  color: #dfeeff;
+  color: var(--white);
+  font-weight: 800;
+}
+
+.brand-text small {
+  margin-top: 0.28rem;
+  color: #a9d5f7;
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
 }
 
 .nav-menu {
