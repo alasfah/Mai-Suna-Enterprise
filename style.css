@@ -92,18 +92,15 @@ section[id] {
   letter-spacing: 0.03em;
 }
 
-.brand-mark {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 42px;
-  height: 42px;
-  border-radius: 14px;
-  background: linear-gradient(135deg, var(--blue-500), var(--navy-700));
-  color: var(--white);
-  font-size: 1.05rem;
-  font-weight: 800;
-  box-shadow: 0 7px 16px rgba(38, 135, 223, 0.28);
+.brand-logo {
+  width: 60px;
+  height: 60px;
+  padding: 0.35rem;
+  border-radius: 50%;
+  background: var(--white);
+  object-fit: contain;
+  object-position: center;
+  box-shadow: 0 7px 16px rgba(0, 0, 0, 0.15);
 }
 
 .brand-text {
@@ -933,8 +930,9 @@ section[id] {
     padding: 80px 0;
   }
 
-  .brand-text {
-    font-size: 0.8rem;
+  .brand-logo {
+    width: 52px;
+    height: 52px;
   }
 
   .hero {
